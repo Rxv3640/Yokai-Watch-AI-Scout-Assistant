@@ -28,7 +28,7 @@ yokai-rag-assistant/
 
 ## RAG architecture diagram (In progress)
 
-
+![Data Ingestion](images/IngestionArchitecture.png)
 
 
 ## Technologies used
