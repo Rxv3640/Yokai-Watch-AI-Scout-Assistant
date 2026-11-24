@@ -28,3 +28,7 @@ def load_data():
   )
 
     return docs
+
+
+
+print(load_data())
