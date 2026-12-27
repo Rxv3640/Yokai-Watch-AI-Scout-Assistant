@@ -26,7 +26,7 @@ yokai-rag-assistant/
 └── README.md
 ```
 
-## RAG architecture diagram (In progress)
+## RAG architecture diagram
 
 ![Architecture Image](images/RAGArchitecture.png)
 
