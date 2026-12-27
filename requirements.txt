@@ -1,0 +1,14 @@
+# LLM and RAG
+
+langchain-core
+
+google-genai
+
+#Vector Database
+
+chromadb
+
+#Embedding Models
+
+sentence_transformers
+
