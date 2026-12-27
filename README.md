@@ -28,7 +28,7 @@ yokai-rag-assistant/
 
 ## RAG architecture diagram (In progress)
 
-![Data Ingestion](images/IngestionArchitecture.png)
+![Architecture Image](images/RAGArchitecture.png)
 
 
 ## Technologies used
@@ -48,3 +48,16 @@ yokai-rag-assistant/
 - Ask specific questions about the Yokai Watch characters through typing in the chatbot input box.
 - Shows your chatbot conversation history.
 - Chatbot produces AI-generated responses to answer a user's questions.
+
+
+## What the application looks like
+
+![Application Image](images/App.png)
+
+
+## Evaluation Results of the LLM (Evaluated on testing dataset)
+
+- Precision: 17.9%
+- Recall: 59.5%
+- Accuracy: 53.3%
+

@@ -1,0 +1,93 @@
+
+[
+  {
+    "id": "Q1",
+    "category": "factual_retrieval",
+    "question": "What is Jibanyan's favorite food?",
+    "expected_answer": "Chocolate Bars"
+  },
+  {
+    "id": "Q2",
+    "category": "factual_retrieval",
+    "question": "What tribe does Komasan belong to?",
+    "expected_answer": "Charming"
+  },
+  {
+    "id": "Q3",
+    "category": "factual_retrieval",
+    "question": "What rank is Whisper?",
+    "expected_answer": "E"
+  },
+  {
+    "id": "Q4",
+    "category": "factual_retrieval",
+    "question": "What ability does Walkappa have?",
+    "expected_answer": "Water Splash"
+  },
+  {
+    "id": "Q5",
+    "category": "factual_retrieval",
+    "question": "What is Hungramps' description?",
+    "expected_answer": "A gruff old Yo-kai who makes people hungry, then eats everything in sight."
+  },
+  {
+    "id": "Q6",
+    "category": "attribute_retrieval",
+    "question": "Which Yo-kai belong to the Charming tribe?",
+    "expected_answer": "Jibanyan, Komasan, Komajiro, Tattletell"
+  },
+  {
+    "id": "Q7",
+    "category": "attribute_retrieval",
+    "question": "Which Yo-kai have Fire as an ability?",
+    "expected_answer": "Komasan, Komajiro"
+  },
+  {
+    "id": "Q8",
+    "category": "attribute_retrieval",
+    "question": "Which Yo-kai have rank D and belong to the Tough tribe?",
+    "expected_answer": "Hungramps, Noway"
+  },
+  {
+    "id": "Q9",
+    "category": "attribute_retrieval",
+    "question": "Which Yo-kai like Soft Serve?",
+    "expected_answer": "Komasan, Komajiro"
+  },
+  {
+    "id": "Q10",
+    "category": "comparison",
+    "question": "What is the difference between Komasan and Komajiro?",
+    "expected_answer": "Both are Charming rank D Yo-kai with Soft Serve as their favorite food and Fire as their ability. Komasan is fascinated by city life, while Komajiro adjusts to city life more easily."
+  },
+  {
+    "id": "Q11",
+    "category": "comparison",
+    "question": "What is the difference between Jibanyan and Hungramps?",
+    "expected_answer": "Jibanyan is a Charming rank D cat Yo-kai who likes Chocolate Bars and has Paws of Fury. Hungramps is a Tough rank D Yo-kai who likes Rice Balls and has Gluttonous Rage."
+  },
+  {
+    "id": "Q12",
+    "category": "multi_attribute_reasoning",
+    "question": "Which Yo-kai belong to the Mysterious tribe, and what are their abilities?",
+    "expected_answer": "Whisper has Yo-kai Butler, and Wazzat has Forget Fog."
+  },
+  {
+    "id": "Q13",
+    "category": "multi_attribute_reasoning",
+    "question": "Which Yo-kai have abilities that affect people's behavior, and what do those abilities do?",
+    "expected_answer": "Hungramps makes people hungry; Noway makes people say no; Walkappa makes people say embarrassing things; Tattletell makes people reveal secrets; Wazzat makes people forget things; Insomni keeps people awake."
+  },
+  {
+    "id": "Q14",
+    "category": "negative_retrieval",
+    "question": "What is Jibanyan's exact age?",
+    "expected_answer": "The dataset does not provide Jibanyan's age."
+  },
+  {
+    "id": "Q15",
+    "category": "negative_retrieval",
+    "question": "What is Whisper's favorite ability?",
+    "expected_answer": "The dataset does not provide this information. Whisper's listed ability is Yo-kai Butler."
+  }
+]
