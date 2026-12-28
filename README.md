@@ -71,7 +71,7 @@ git clone https://github.com/Rxv3640/Yokai-Watch-AI-Scout-Assistant.git
 
 ```
 
-- Create a Virtual Environment
+- Create a Virtual Environment (for Windows)
 
 ```bash
 
@@ -80,6 +80,17 @@ python -m venv venv
 venv\Scripts\Activate.ps1
 
 ```
+
+- Create a Virtual Environment (for macOs)
+
+```bash
+
+python -m venv venv
+
+source venv/bin/activate
+
+```
+
 
 - Install dependencies
 
