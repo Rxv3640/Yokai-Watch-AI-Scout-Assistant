@@ -61,3 +61,50 @@ yokai-rag-assistant/
 - Recall: 59.5%
 - Accuracy: 53.3%
 
+## Installation Instructions
+
+- Clone repository
+
+```bash
+
+git clone https://github.com/Rxv3640/Yokai-Watch-AI-Scout-Assistant.git
+
+```
+
+- Create a Virtual Environment
+
+```bash
+
+python -m venv venv
+
+venv\Scripts\Activate.ps1
+
+```
+
+- Install dependencies
+
+```bash
+
+pip install -r requirements.txt
+
+```
+
+- Configure Environment Variables
+
+- Create an .env file in the root directory of the project.
+
+- Use a Google Gemini API Key
+
+```bash
+
+GEMINI_API_KEY=api_key
+
+```
+
+- Run Application
+
+```bash
+
+python app.py
+
+```
