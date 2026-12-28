@@ -89,11 +89,7 @@ pip install -r requirements.txt
 
 ```
 
-- Configure Environment Variables
-
-- Create an .env file in the root directory of the project.
-
-- Use a Google Gemini API Key
+- Configure Environment Variables by creating an .env file in the root directory of the project and put a Google Gemini API Key.
 
 ```bash
 
