@@ -112,6 +112,6 @@ GEMINI_API_KEY=api_key
 
 ```bash
 
-python app.py
+streamlit run app.py
 
 ```
